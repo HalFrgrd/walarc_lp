@@ -658,13 +658,18 @@
       {
         "filename": "walarc_lp.kicad_sch",
         "name": "walarc_lp",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "58d99e01-713d-47ca-b6c6-81eaae849106"
       }
     ],
-    "used_designators": "C1",
+    "used_designators": "USB1,R1-2,Q1,U1-5,#PWR1-3,#PWR21-23,#PWR26-28,SW1-3,FPC1,C1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "58d99e01-713d-47ca-b6c6-81eaae849106",
+      "walarc_lp"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
