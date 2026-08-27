@@ -19,7 +19,6 @@
     - Comes with the VDDH stuff already set up so it can be powered directly from lipo / usb.
     - Reasonably easy to procure
 
-# Inspire by
-
+# Inspired by
 - [LP44_split](https://github.com/juncho26/LP44_Split)
 - [delta-omega](https://github.com/unspecworks/delta-omega)
