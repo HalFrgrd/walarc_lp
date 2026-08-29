@@ -366,7 +366,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/32ba45a1-dd4b-49f8-b9af-0e693bc9718e")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -959,7 +959,7 @@
 		)
 		(path "/8d304c93-6c6f-4f12-9d56-fade0faa0ad6")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2103,7 +2103,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -2334,7 +2334,7 @@
 		(property ki_fp_filters "D_*")
 		(path "/b18b32b4-b354-4cf4-bb31-a4aab7741784")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2618,7 +2618,7 @@
 		)
 		(path "/603a95a7-f175-4050-8ba0-8d4545dd7be2")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3762,7 +3762,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -3818,7 +3818,7 @@
 		)
 		(path "/d0f5cf01-36aa-4b20-8061-4957d0df6524")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4962,7 +4962,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -5254,7 +5254,7 @@
 			)
 		)
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5670,7 +5670,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ca826306-5ba8-4b38-8c82-df38700e7737")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5854,7 +5854,7 @@
 		)
 		(path "/ccef9dd0-eb58-49a7-86ce-12219ca45c79")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6998,7 +6998,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -7052,7 +7052,7 @@
 		)
 		(path "/4c67723a-b7d7-4d35-bec9-670d6067ae85")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7716,7 +7716,7 @@
 		)
 		(path "/bf058e38-489d-4225-87b3-ca51cbc52480")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8860,7 +8860,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -8916,7 +8916,7 @@
 		)
 		(path "/e7d737dd-c0c4-427a-b717-4f368182e639")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10060,7 +10060,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -10369,7 +10369,7 @@
 		(property ki_fp_filters "Q_*")
 		(path "/230aae2c-e666-4d95-8cfd-11304f03aee6")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10853,7 +10853,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f04f5085-0e6b-4aea-88fc-98440a0aa58c")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11037,7 +11037,7 @@
 		)
 		(path "/af3df342-b0d0-48a6-bc44-4efb2c545030")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12181,7 +12181,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -12237,7 +12237,7 @@
 		)
 		(path "/151f74bb-db70-4ce1-9b7d-32e797329da7")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13381,7 +13381,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -13442,7 +13442,7 @@
 		(property ki_fp_filters "*TC2030*")
 		(path "/1acd619a-38e2-4b7c-b785-db695e59f484")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13708,7 +13708,7 @@
 		)
 		(path "/2555a235-6cf4-4fc3-9999-850098c7e1be")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14220,7 +14220,7 @@
 		)
 		(path "/e4c2861b-0529-4aff-81e5-a281116d5d01")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15364,7 +15364,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -15647,7 +15647,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2fd10139-53f6-4188-9142-d4640b695cf9")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15831,7 +15831,7 @@
 		)
 		(path "/1dd63a93-72ad-4724-a272-2611382ef73c")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16975,7 +16975,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -17031,7 +17031,7 @@
 		)
 		(path "/8788c6fa-58f7-4936-9845-e4db512f0be2")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18175,7 +18175,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -18231,7 +18231,7 @@
 		)
 		(path "/54e6f87a-defd-4416-be60-1001c5d5e15c")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19375,7 +19375,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -19444,7 +19444,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/2ff375d5-4f79-438e-9940-8fac7857ca68")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20020,7 +20020,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/50ca9cd4-0569-4fa6-995a-ec7f32f8219b")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20892,7 +20892,7 @@
 		)
 		(path "/e0f69514-8e4f-488b-a100-03b08eb3b847")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22036,7 +22036,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -22092,7 +22092,7 @@
 		)
 		(path "/b5d75f90-b69f-4186-b002-ef137d07de3a")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23236,7 +23236,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -23467,7 +23467,7 @@
 		(property ki_fp_filters "D_*")
 		(path "/5f9412d3-ce49-4439-a71d-df1a9143d44c")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23751,7 +23751,7 @@
 		)
 		(path "/35b06c8d-8d54-43ae-bbe0-740da512520d")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24895,7 +24895,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -24951,7 +24951,7 @@
 		)
 		(path "/dec56c55-5980-4237-a4e2-9bc277aeab62")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26095,7 +26095,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -26378,7 +26378,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6c2c5fbf-ddf9-41fd-915c-c1eb8b4f4302")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26562,7 +26562,7 @@
 		)
 		(path "/699976f2-2885-46eb-94ab-15ef2869d185")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27706,7 +27706,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -27989,7 +27989,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/20f9fe09-734e-486a-adb7-680bfe77d2db")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28306,7 +28306,7 @@
 		)
 		(path "/41f0bad0-6eff-40ed-b974-5974bc92e735")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28760,7 +28760,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e3ca062b-bfe0-47fa-96fc-8b98ab9ddd17")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28944,7 +28944,7 @@
 		)
 		(path "/335cf85b-c591-4338-a5aa-0a19f016def3")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30088,7 +30088,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -30371,7 +30371,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c511cac6-47ae-4e61-a4b0-cf76879d7286")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30555,7 +30555,7 @@
 		)
 		(path "/f9917c8f-fcd3-40a1-b943-da9df90dba38")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31699,7 +31699,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -31943,7 +31943,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/57509dce-26b7-4227-8a49-b1721035d066")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32127,7 +32127,7 @@
 		)
 		(path "/78adcdc8-bfcc-4557-b8e7-8ed4a00a2a99")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -33271,7 +33271,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -33327,7 +33327,7 @@
 		)
 		(path "/8c0562a4-8535-4203-9da9-85b0cfcf376b")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34471,7 +34471,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -34527,7 +34527,7 @@
 		)
 		(path "/2160c6af-3aa8-4515-ba15-daaf8c2f12dc")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -35671,7 +35671,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -35762,7 +35762,7 @@
 		)
 		(path "/47b9eeeb-7a0a-413f-b81f-0f5b2468ce5e")
 		(sheetname "/")
-		(sheetfile "walarc_lp.kicad_sch")
+		(sheetfile "walarc_left.kicad_sch")
 		(units
 			(unit
 				(name "A")

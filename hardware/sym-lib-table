@@ -1,5 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "halfr") (type "KiCad") (uri "${KIPRJMOD}/kicad_assets/halfr.kicad_sym") (options "") (descr ""))
-	(lib (name "easyeda") (type "KiCad") (uri "${KIPRJMOD}/kicad_assets/easyeda.kicad_sym") (options "") (descr ""))
-)
