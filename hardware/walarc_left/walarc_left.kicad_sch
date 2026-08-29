@@ -10218,7 +10218,7 @@
 			)
 		)
 	)
-	(global_label "VPERIPH"
+	(global_label "VPERIPHASD"
 		(shape input)
 		(at 321.31 129.54 0)
 		(fields_autoplaced yes)
@@ -10230,7 +10230,7 @@
 		)
 		(uuid "e4b511a5-a0d0-4386-b9c3-9db2cb922d42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.2781 129.54 0)
+			(at 335.8462 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
