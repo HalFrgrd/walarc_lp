@@ -429,13 +429,17 @@
         "uuid": "a15e405e-33c7-48ec-af82-6239229c4080"
       }
     ],
-    "used_designators": "BT1-2,C1-4,D1-4,F1-2,Q1-4,U1-5,J1-8,R1-22,USB1-2,SW1-48,#PWR1-92",
+    "used_designators": "#PWR1-92,SW1-48,USB1-2,R1-22,J1-8,U1-5,Q1-4,F1-2,D1-4,C1-4,BT1-2",
     "variants": []
   },
   "sheets": [
     [
       "a15e405e-33c7-48ec-af82-6239229c4080",
       "Root"
+    ],
+    [
+      "87d7cba1-ef17-4dc4-a36f-0b62c09a949e",
+      "walarc_keyboard_common"
     ]
   ],
   "text_variables": {},
