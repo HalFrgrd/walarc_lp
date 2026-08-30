@@ -26,6 +26,15 @@
     So getting some https://www.lcsc.com/category/792.html?sid=20E182E72AAA19611EE34C4F3D9689E0 to try would be good. 1.27mm 2x05pin smt vertical 
     https://www.lcsc.com/category/793.html?sid=74A0A54B3D8D1E38FECCAA5AD7084CF6 pin sockets
 
+- Track pad: MTCH6102
+    - This comes in a SSOP package for easy soldering.
+    - Seems to be quite low power ~12uA when it is standby.
+    - I'll need a 4 layer board since the idea with the hatching is to have cols on one layer and rows on another.
+    Since I want the entire pcb to be the trackpad, I need a 4 layer board. Cols on top layer, rows on layer beneath it, gnd plane, then electronics.
+    - Tented vias?
+    - cover in a gliding surface? Screen protector?
+    - Zephyr stuff here: https://github.com/Sens-Wear/firmware/blob/main/README.md
+
 # Inspired by
 - [LP44_split](https://github.com/juncho26/LP44_Split)
 - [delta-omega](https://github.com/unspecworks/delta-omega)
