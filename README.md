@@ -25,6 +25,7 @@
     Not sure which pin header / socket combo works best to make up this height
     So getting some https://www.lcsc.com/category/792.html?sid=20E182E72AAA19611EE34C4F3D9689E0 to try would be good. 1.27mm 2x05pin smt vertical 
     https://www.lcsc.com/category/793.html?sid=74A0A54B3D8D1E38FECCAA5AD7084CF6 pin sockets
+    - https://www.lcsc.com/datasheet/C5382952.pdf?spm=wm.fly.bg.10.pdf___wm.ssy.tc.1.tz&lcsc_vid=E1EPBAVeQ1EPX11QRFVeV1VWR1cIVFVXTlRXVAZQRFYxVlNeT1dcVl1eRlBcVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D seems pretty versatile. there a few different sizes. and it starts failry tall.
 
 - Track pad: MTCH6102
     - This comes in a SSOP package for easy soldering.

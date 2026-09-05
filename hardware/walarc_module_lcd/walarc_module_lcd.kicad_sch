@@ -1247,7 +1247,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda:PZ127VS-12-10-H10-A38"
+		(symbol "easyeda:FTSH-105-01-L-DV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1263,7 +1263,7 @@
 					)
 				)
 			)
-			(property "Value" "PZ127VS-12-10-H10-A38"
+			(property "Value" "FTSH-105-01-L-DV"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1273,7 +1273,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda:CONN-SMD_10P-P1.27_XFCN_PZ127VS-12-10-H10-A38"
+			(property "Footprint" "easyeda:HDR-SMD_FTSH-105-02-L-DV-TR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1284,8 +1284,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5199898.pdf"
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1306,8 +1306,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2935458"
-				(at 0 -15.24 0)
+			(property "Manufacturer" "SAMTEC"
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1317,7 +1317,29 @@
 					)
 				)
 			)
-			(symbol "PZ127VS-12-10-H10-A38_0_1"
+			(property "MPN" "FTSH-105-01-L-DV"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C5199898"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FTSH-105-01-L-DV_0_1"
 				(rectangle
 					(start -3.81 7.62)
 					(end 3.81 -7.62)
@@ -3552,6 +3574,143 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda:FTSH-105-01-L-DV")
+		(at 109.22 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a84d25a-d38e-4465-915f-f3a34debc7c8")
+		(property "Reference" "H1"
+			(at 109.22 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FTSH-105-01-L-DV"
+			(at 109.22 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda:HDR-SMD_FTSH-105-02-L-DV-TR"
+			(at 109.22 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5199898.pdf"
+			(at 109.22 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMTEC"
+			(at 109.22 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTSH-105-01-L-DV"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5199898"
+			(at 109.22 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a38fa70-4673-40be-af9e-deefd24cb895")
+		)
+		(pin "9"
+			(uuid "6473145b-341c-4354-ab09-9bdb51282413")
+		)
+		(pin "10"
+			(uuid "76ce5ed8-c457-4ba3-87ab-27abd772018e")
+		)
+		(pin "1"
+			(uuid "dad5e431-afbd-451f-93c5-f5972143f878")
+		)
+		(pin "8"
+			(uuid "965de7b0-b295-423d-913c-7ba1a218d1c3")
+		)
+		(pin "4"
+			(uuid "cd637cf1-2d0e-442d-b0fd-f064294d61d2")
+		)
+		(pin "7"
+			(uuid "52c7991d-579b-4261-9ef9-dd09a9855c06")
+		)
+		(pin "3"
+			(uuid "6e8cb8b1-8169-4428-bdc3-d49e4eea6d2a")
+		)
+		(pin "5"
+			(uuid "3e59274b-7221-4ace-b995-5309006fb841")
+		)
+		(pin "6"
+			(uuid "4e34ea4a-cdc5-4842-9cd6-911966d25622")
+		)
+		(instances
+			(project "walarc_module_lcd"
+				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V0")
 		(at 115.57 50.8 270)
 		(unit 1)
@@ -5415,121 +5574,6 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda:PZ127VS-12-10-H10-A38")
-		(at 109.22 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cab1a61e-19b3-4b90-858f-abeecb901632")
-		(property "Reference" "H1"
-			(at 109.22 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PZ127VS-12-10-H10-A38"
-			(at 109.22 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda:CONN-SMD_10P-P1.27_XFCN_PZ127VS-12-10-H10-A38"
-			(at 109.22 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 109.22 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2935458"
-			(at 109.22 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "f98453b3-aa7d-428f-bf88-9e64a8940b06")
-		)
-		(pin "9"
-			(uuid "b8759c97-e598-4321-8843-d5155e99868d")
-		)
-		(pin "8"
-			(uuid "07e75035-5175-4f06-962d-68c65c1090d5")
-		)
-		(pin "2"
-			(uuid "6e5782db-4b7b-4c79-8e25-41fda991d5a2")
-		)
-		(pin "3"
-			(uuid "e1e879df-d5f9-4574-ac77-4b29c437a3e6")
-		)
-		(pin "7"
-			(uuid "53580061-3e61-4f56-af4c-b6f46dec183b")
-		)
-		(pin "1"
-			(uuid "a5887046-2cba-4730-a041-bbbbc1da0bf9")
-		)
-		(pin "6"
-			(uuid "05023863-2f59-4727-9f54-a5c3b8e9eab1")
-		)
-		(pin "10"
-			(uuid "a70bf136-b85e-486b-a34e-b56a189d3e14")
-		)
-		(pin "5"
-			(uuid "7baf20b6-2031-444a-b39e-85cefbda1f0d")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda:59170-1-S-00-D")
 		(at 172.72 129.54 0)
 		(unit 1)
@@ -5856,9 +5900,9 @@
 		(members "00a3bfe3-0cb4-4b3c-8f74-160ec907c448" "0ddb48a2-7c9b-4d4f-aad2-039546ffa7e0"
 			"535ce4bc-6bd8-4ba3-b499-116301be44fd" "57bc80f2-dec3-4893-aba0-2fa83f3e331f"
 			"674de1ab-afe0-4d39-b2ca-c74a3f16a39f" "81caa360-e35c-42c6-8d38-50a380e717ef"
-			"b3e8d739-82cc-45e9-9628-a4ea17c0250b" "cab1a61e-19b3-4b90-858f-abeecb901632"
-			"cb964497-cf54-4f56-b9a7-2f8948d94132" "f356123f-9e4f-49ec-88e7-6065e24beb95"
-			"f4dc47fb-630e-4001-ae99-48401e193a70" "f63da37f-a640-4e6a-be5c-78613b9ce2fc"
+			"b3e8d739-82cc-45e9-9628-a4ea17c0250b" "cb964497-cf54-4f56-b9a7-2f8948d94132"
+			"f356123f-9e4f-49ec-88e7-6065e24beb95" "f4dc47fb-630e-4001-ae99-48401e193a70"
+			"f63da37f-a640-4e6a-be5c-78613b9ce2fc"
 		)
 	)
 	(sheet_instances
