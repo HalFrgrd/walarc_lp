@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.4
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +239,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -661,7 +675,7 @@
         "uuid": "58d99e01-713d-47ca-b6c6-81eaae849106"
       }
     ],
-    "used_designators": "C1-4,FPC1,D1-3,SW1-3,SW21-22,#PWR1-3,#PWR21-23,#PWR26-47,U1-5,Q1-2,F1,R1-11,USB1,J1-4,H1-4,BT1",
+    "used_designators": "C1-4,FPC1,D1-3,SW1-3,SW21-22,#PWR1-3,#PWR21-23,#PWR26-48,U1-5,Q1-2,F1,R1-12,USB1,J1-6,H1-4,BT1",
     "variants": []
   },
   "sheets": [
