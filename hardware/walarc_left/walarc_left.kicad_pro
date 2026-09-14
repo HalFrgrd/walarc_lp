@@ -532,7 +532,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "SW_R4C4"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -675,7 +680,7 @@
         "uuid": "58d99e01-713d-47ca-b6c6-81eaae849106"
       }
     ],
-    "used_designators": "C1-4,FPC1,D1-3,SW1-3,SW21-22,#PWR1-3,#PWR21-23,#PWR26-48,U1-5,Q1-2,F1,R1-12,USB1,J1-6,H1-4,BT1",
+    "used_designators": "C1-4,FPC1,D1-3,SW1-3,SW21-22,#PWR1-3,#PWR21-23,#PWR26-50,U1-5,Q1-2,F1,R1-12,USB1,J1-6,H1-4,BT1",
     "variants": []
   },
   "sheets": [
