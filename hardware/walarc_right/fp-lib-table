@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "halfr") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/halfr.pretty") (options "") (descr ""))
+	(lib (name "easyeda") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/easyeda.pretty") (options "") (descr ""))
+	(lib (name "keyswitches") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/third_party/keyswitches.pretty") (options "") (descr ""))
+)
