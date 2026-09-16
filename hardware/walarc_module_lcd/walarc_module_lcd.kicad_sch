@@ -785,468 +785,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0603,10kΩ"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 1.778 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "10kΩ"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 0.8 0.8)
-					)
-				)
-			)
-			(property "Footprint" "PCM_JLCPCB:R_0603"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C25804"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Stock" "51181774"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Price" "0.004USD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Process" "SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Minimum Qty" "20"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Attrition Qty" "10"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Class" "Basic Component"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Category" "Resistors,Chip Resistor - Surface Mount"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "0603WAF1002T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Resistance" "10kΩ"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power(Watts)" "100mW"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Type" "Thick Film Resistors"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Overload Voltage (Max)" "75V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Operating Temperature Range" "-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "±1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Temperature Coefficient" "±100ppm/°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603,10kΩ_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0603,10kΩ_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "easyeda:59170-1-S-00-D"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "59170-1-S-00-D"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda:SENSOR-SMD_59170-1-S-00-D"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Sensors_Littelfuse-59170-1-S-00-D_C315909.html"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C315909"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "59170-1-S-00-D_0_1"
-				(rectangle
-					(start -5.08 1.27)
-					(end 5.08 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0) (xy -4.57 0) (xy -4.57 -0.25) (xy 1.52 -0.25)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 4.57 0) (xy 4.57 0.25) (xy -1.52 0.25)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "easyeda:FTSH-105-01-L-DV"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1545,17 +1083,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "halfr:LS027B7DH01"
-			(pin_names
-				(offset 1.016)
-			)
+		(symbol "easyeda:HC-FPC-05-09-10RLTAG"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -1.27 12.7 0)
+			(property "Reference" "FPC"
+				(at 0 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1564,8 +1099,8 @@
 					)
 				)
 			)
-			(property "Value" "LS027B7DH01"
-				(at 0 10.16 0)
+			(property "Value" "HC-FPC-05-09-10RLTAG"
+				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1574,8 +1109,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at -5.08 0 0)
+			(property "Footprint" "easyeda:FPC-SMD_10P-P0.50_HC-FPC-05-09-10RLTAG"
+				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1585,8 +1120,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01_Rev_Jun_2010.pdf"
-				(at -5.08 0 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5213750.pdf"
+				(at 0 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1607,10 +1142,65 @@
 					)
 				)
 			)
-			(symbol "LS027B7DH01_0_1"
+			(property "Manufacturer" "HCTL(华灿天禄)"
+				(at 0 -29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "HC-FPC-05-09-10RLTAG"
+				(at 0 -31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C5213750"
+				(at 0 -34.29 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "FFC/FPC Connectors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HC-FPC-05-09-10RLTAG_0_1"
 				(rectangle
-					(start 6.35 7.62)
-					(end -6.35 -20.32)
+					(start -2.54 13.97)
+					(end 5.08 -13.97)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -1.27 12.7)
+					(radius 0.38)
 					(stroke
 						(width 0)
 						(type default)
@@ -1619,12 +1209,10 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "LS027B7DH01_1_1"
-				(pin input line
-					(at -8.89 5.08 0)
+				(pin unspecified line
+					(at -5.08 11.43 0)
 					(length 2.54)
-					(name "SCLK"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1639,10 +1227,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 2.54 0)
+				(pin unspecified line
+					(at -5.08 8.89 0)
 					(length 2.54)
-					(name "SI"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1657,10 +1245,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 0 0)
+				(pin unspecified line
+					(at -5.08 6.35 0)
 					(length 2.54)
-					(name "SCS"
+					(name "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1675,10 +1263,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -2.54 0)
+				(pin unspecified line
+					(at -5.08 3.81 0)
 					(length 2.54)
-					(name "EXTCOMIN"
+					(name "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1693,10 +1281,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -5.08 0)
+				(pin unspecified line
+					(at -5.08 1.27 0)
 					(length 2.54)
-					(name "DISP"
+					(name "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1711,10 +1299,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -7.62 0)
+				(pin unspecified line
+					(at -5.08 -1.27 0)
 					(length 2.54)
-					(name "VDDA"
+					(name "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1729,10 +1317,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -10.16 0)
+				(pin unspecified line
+					(at -5.08 -3.81 0)
 					(length 2.54)
-					(name "VDD"
+					(name "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1747,10 +1335,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -12.7 0)
+				(pin unspecified line
+					(at -5.08 -6.35 0)
 					(length 2.54)
-					(name "EXTMODE"
+					(name "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1765,10 +1353,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -15.24 0)
+				(pin unspecified line
+					(at -5.08 -8.89 0)
 					(length 2.54)
-					(name "VSS"
+					(name "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1783,10 +1371,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 -17.78 0)
+				(pin unspecified line
+					(at -5.08 -11.43 0)
 					(length 2.54)
-					(name "VSSA"
+					(name "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1794,6 +1382,42 @@
 						)
 					)
 					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 3.81 -16.51 90)
+					(length 2.54)
+					(name "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 3.81 16.51 270)
+					(length 2.54)
+					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2079,26 +1703,6 @@
 		)
 		(uuid "00397591-4403-46b2-b1b3-f535a374a437")
 	)
-	(text_box "For the left half, populate one slot and a magnet in the other. For the right half, the opposite."
-		(exclude_from_sim no)
-		(at 152.4 106.68 0)
-		(size 35.56 8.89)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "812db77c-cce3-4703-9f4f-740087577715")
-	)
 	(junction
 		(at 162.56 58.42)
 		(diameter 0)
@@ -2110,12 +1714,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e96601c-7fde-4013-a78b-7efe86853915")
-	)
-	(junction
-		(at 160.02 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7004f1bb-34b7-4ceb-9a09-83e6076b202b")
 	)
 	(junction
 		(at 168.91 58.42)
@@ -2134,12 +1732,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef13000f-e9dd-4863-9128-0e01703d39a4")
-	)
-	(junction
-		(at 160.02 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efe9b4a3-49a0-4936-91cd-536620bc7185")
 	)
 	(wire
 		(pts
@@ -2183,16 +1775,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 129.54) (xy 160.02 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fc1ee2e-c37a-44fd-9ab6-6949a6926cbd")
-	)
-	(wire
-		(pts
 			(xy 151.13 55.88) (xy 153.67 55.88)
 		)
 		(stroke
@@ -2200,26 +1782,6 @@
 			(type default)
 		)
 		(uuid "5f4e995b-0ca5-484a-a737-322086ecd052")
-	)
-	(wire
-		(pts
-			(xy 158.75 153.67) (xy 160.02 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90d8089d-1a6a-48c8-98e4-89012d69ac06")
-	)
-	(wire
-		(pts
-			(xy 160.02 129.54) (xy 165.1 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9434b59d-b598-47bb-95df-501ff0cec3bf")
 	)
 	(wire
 		(pts
@@ -2263,16 +1825,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 153.67) (xy 165.1 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee39c2b8-b69b-4707-9cd7-1a94be1eb35a")
-	)
-	(wire
-		(pts
 			(xy 168.91 58.42) (xy 168.91 60.96)
 		)
 		(stroke
@@ -2283,7 +1835,7 @@
 	)
 	(global_label "MOD_GPIO2"
 		(shape input)
-		(at 115.57 60.96 0)
+		(at 115.57 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2293,7 +1845,7 @@
 		)
 		(uuid "0ddb48a2-7c9b-4d4f-aad2-039546ffa7e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.2595 60.96 0)
+			(at 129.2595 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2355,7 +1907,7 @@
 	)
 	(global_label "SPI_MOSI"
 		(shape input)
-		(at 115.57 53.34 0)
+		(at 115.57 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2365,7 +1917,7 @@
 		)
 		(uuid "535ce4bc-6bd8-4ba3-b499-116301be44fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127.2033 53.34 0)
+			(at 127.2033 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2403,7 +1955,7 @@
 	)
 	(global_label "MOD_GPIO1"
 		(shape input)
-		(at 102.87 60.96 180)
+		(at 102.87 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2413,31 +1965,7 @@
 		)
 		(uuid "81caa360-e35c-42c6-8d38-50a380e717ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 89.1805 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MOD_GPIO1"
-		(shape input)
-		(at 158.75 153.67 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "852ca881-24b1-4df3-b316-68d800222254")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 145.0605 153.67 0)
+			(at 89.1805 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2475,7 +2003,7 @@
 	)
 	(global_label "SPI_CLK"
 		(shape input)
-		(at 102.87 53.34 180)
+		(at 102.87 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2485,7 +2013,7 @@
 		)
 		(uuid "b3e8d739-82cc-45e9-9628-a4ea17c0250b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.2648 53.34 0)
+			(at 92.2648 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2499,7 +2027,7 @@
 	)
 	(global_label "I2C_SCL"
 		(shape input)
-		(at 102.87 58.42 180)
+		(at 102.87 53.34 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2509,31 +2037,7 @@
 		)
 		(uuid "cb964497-cf54-4f56-b9a7-2f8948d94132")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.3253 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MOD_GPIO1"
-		(shape input)
-		(at 158.75 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ed192664-6c05-4f21-9604-afa72de4021a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 145.0605 129.54 0)
+			(at 92.3253 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2571,7 +2075,7 @@
 	)
 	(global_label "I2C_SDA"
 		(shape input)
-		(at 115.57 58.42 0)
+		(at 115.57 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2581,7 +2085,7 @@
 		)
 		(uuid "f63da37f-a640-4e6a-be5c-78613b9ce2fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.1752 58.42 0)
+			(at 126.1752 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2906,97 +2410,6 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda:59170-1-S-00-D")
-		(at 172.72 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0fc3ed0a-fb41-4857-b2c2-ee2dfa8f720c")
-		(property "Reference" "U3"
-			(at 172.72 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "59170-1-S-00-D"
-			(at 172.72 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda:SENSOR-SMD_59170-1-S-00-D"
-			(at 172.72 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Sensors_Littelfuse-59170-1-S-00-D_C315909.html"
-			(at 172.72 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 172.72 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C315909"
-			(at 172.72 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "992f29ad-392d-4da7-9382-2d5d27f8a7fb")
-		)
-		(pin "2"
-			(uuid "29ffa724-a344-4067-a812-d35bb4774796")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 172.72 68.58 0)
 		(unit 1)
@@ -3147,6 +2560,85 @@
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 198.12 73.66 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31e8c708-754e-4f82-82cd-c95437386250")
+		(property "Reference" "#PWR016"
+			(at 198.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f20f296-72d4-438e-95b3-5bae3bbb0ea3")
+		)
+		(instances
+			(project "walarc_module_lcd"
+				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -3310,191 +2802,6 @@
 		)
 	)
 	(symbol
-		(lib_id "halfr:LS027B7DH01")
-		(at 198.12 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3eb840ad-3888-4934-80d3-1dc55065e6d7")
-		(property "Reference" "U1"
-			(at 205.74 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LS027B7DH01"
-			(at 205.74 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01_Rev_Jun_2010.pdf"
-			(at 193.04 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "91c85ac9-519c-4d2e-a930-11cc86c585d6")
-		)
-		(pin "7"
-			(uuid "643af852-c806-465c-821a-4edb5c01ffe1")
-		)
-		(pin "6"
-			(uuid "1b6e9e2e-168f-4e35-92fe-0765ad3f56aa")
-		)
-		(pin "5"
-			(uuid "b8a37edb-490a-40f3-9868-7e84e8420b79")
-		)
-		(pin "4"
-			(uuid "54b197b6-bc6c-4172-a58c-b4fc9ba49fef")
-		)
-		(pin "3"
-			(uuid "a232468b-0a33-465b-a1c8-89c86fab8239")
-		)
-		(pin "2"
-			(uuid "aac92a20-01ee-4f29-9214-12e683a12877")
-		)
-		(pin "1"
-			(uuid "1c238be0-95cb-4abb-823d-4a6fb3e7c295")
-		)
-		(pin "8"
-			(uuid "85e9f62d-ac8a-4b54-97b5-2833e8c65fcd")
-		)
-		(pin "10"
-			(uuid "5bc5370e-070a-4483-bdca-fd6ea750c7b0")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 180.34 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f1b2b79-8e39-48f6-99cb-397fd89e793f")
-		(property "Reference" "#PWR011"
-			(at 186.69 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 129.5399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7248d9f-9ae3-4a6f-b57d-965005bbf6e5")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 189.23 63.5 270)
 		(unit 1)
@@ -3583,7 +2890,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4a84d25a-d38e-4465-915f-f3a34debc7c8")
 		(property "Reference" "H1"
 			(at 109.22 43.18 0)
@@ -3596,7 +2902,7 @@
 			)
 		)
 		(property "Value" "FTSH-105-01-L-DV"
-			(at 109.22 45.72 0)
+			(at 109.22 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3712,7 +3018,8 @@
 	)
 	(symbol
 		(lib_id "power:+3V0")
-		(at 115.57 50.8 270)
+		(at 115.57 60.96 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3723,7 +3030,7 @@
 		(fields_autoplaced yes)
 		(uuid "57bc80f2-dec3-4893-aba0-2fa83f3e331f")
 		(property "Reference" "#PWR06"
-			(at 111.76 50.8 0)
+			(at 111.76 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3734,7 +3041,7 @@
 			)
 		)
 		(property "Value" "+3V0"
-			(at 119.38 50.7999 90)
+			(at 119.38 60.9601 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3745,7 +3052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 50.8 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3756,7 +3063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 50.8 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3767,7 +3074,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V0\""
-			(at 115.57 50.8 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,8 +3173,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V0")
-		(at 160.02 121.92 0)
+		(lib_id "power:GND")
+		(at 198.12 40.64 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3876,9 +3184,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7703c13e-9364-459f-840f-2d1309047416")
-		(property "Reference" "#PWR013"
-			(at 160.02 125.73 0)
+		(uuid "61a7a760-843c-4468-b69a-f5fd6ecd3f1d")
+		(property "Reference" "#PWR015"
+			(at 198.12 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3888,8 +3196,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V0"
-			(at 160.02 116.84 0)
+		(property "Value" "GND"
+			(at 198.12 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3899,7 +3207,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 121.92 0)
+			(at 198.12 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3910,7 +3218,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 121.92 0)
+			(at 198.12 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3920,8 +3228,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V0\""
-			(at 160.02 121.92 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,12 +3240,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e85bc96-439b-4a2a-aec3-e417b95f8416")
+			(uuid "24c34977-584f-41fd-9598-b758bc6cc5f5")
 		)
 		(instances
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -4180,274 +3488,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 160.02 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b8f5aef-b7c2-41f2-a64c-3d24b6692009")
-		(property "Reference" "R1"
-			(at 162.56 149.8599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 160.02 149.86 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 158.242 149.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "51181774"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0603WAF1002T5E"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kΩ"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "100mW"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44841f50-2593-4937-b6ce-0bca797595db")
-		)
-		(pin "2"
-			(uuid "fa18982e-f7c1-4ce5-920f-8ca91cf2acf1")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 95.25 128.27 0)
 		(unit 1)
@@ -4597,428 +3637,6 @@
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Auxiliary_Items:Generic_Outline")
-		(at 195.58 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "853f3619-6dba-4af4-bae5-ebee379ba9e2")
-		(property "Reference" "H8"
-			(at 201.93 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Magnet"
-			(at 201.93 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic outline for a module"
-			(at 195.58 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "H8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 160.02 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b46a957-7673-4bdd-87ef-7251c17579bc")
-		(property "Reference" "R2"
-			(at 162.56 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 160.02 125.73 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 158.242 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "51181774"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0603WAF1002T5E"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kΩ"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "100mW"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 160.02 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18727893-b0d7-48f1-92a3-f8b48e289fc6")
-		)
-		(pin "2"
-			(uuid "0d6d5013-b8f4-4817-8d81-4ec4d0c8d8bd")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V0")
-		(at 160.02 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "919e10d8-91c7-49a5-991a-03e1e4b55308")
-		(property "Reference" "#PWR014"
-			(at 160.02 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V0"
-			(at 160.02 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V0\""
-			(at 160.02 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2fd03c23-7991-4fcb-bdde-a31045ae0e30")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5253,85 +3871,6 @@
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
 					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 180.34 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ae5ddd7a-8e99-459a-a1a4-d5e9eff5fa7d")
-		(property "Reference" "#PWR012"
-			(at 186.69 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 153.6699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "314778c6-bf12-4de8-9eb7-e9029ce0224d")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -5574,8 +4113,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda:59170-1-S-00-D")
-		(at 172.72 129.54 0)
+		(lib_id "easyeda:HC-FPC-05-09-10RLTAG")
+		(at 194.31 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5583,29 +4122,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e288e08f-51ad-447e-b45b-65eee15386c1")
-		(property "Reference" "U2"
-			(at 173.99 116.84 0)
+		(uuid "c426b650-f119-4d08-933c-afe82bf5ebea")
+		(property "Reference" "FPC1"
+			(at 200.66 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "59170-1-S-00-D"
-			(at 172.72 125.73 0)
+		(property "Value" "HC-FPC-05-09-10RLTAG"
+			(at 200.66 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda:SENSOR-SMD_59170-1-S-00-D"
-			(at 172.72 137.16 0)
+		(property "Footprint" "easyeda:FPC-SMD_10P-P0.50_HC-FPC-05-09-10RLTAG"
+			(at 194.31 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5615,8 +4156,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Sensors_Littelfuse-59170-1-S-00-D_C315909.html"
-			(at 172.72 139.7 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5213750.pdf"
+			(at 194.31 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5627,7 +4168,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 129.54 0)
+			(at 194.31 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5637,8 +4178,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C315909"
-			(at 172.72 142.24 0)
+		(property "Manufacturer" "HCTL(华灿天禄)"
+			(at 194.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5648,16 +4189,68 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "68c6081f-dac4-4fba-906a-747269b75707")
+		(property "MPN" "HC-FPC-05-09-10RLTAG"
+			(at 194.31 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5213750"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "aa00ef12-dc25-45f0-82ef-9819e4f870be")
+		)
+		(pin "6"
+			(uuid "de2d7e73-5daf-4aec-a6fb-64ca1cf8c212")
+		)
+		(pin "4"
+			(uuid "993984e7-d13a-4459-b20b-e8bd3474b405")
+		)
+		(pin "10"
+			(uuid "bbbb0bdb-b4e9-4cf2-a64a-0de3a6bf7feb")
+		)
+		(pin "12"
+			(uuid "f1253f1d-89e4-4d65-9fc4-a4ca2f809e09")
 		)
 		(pin "2"
-			(uuid "61d3e70c-5e50-4a2f-a995-c2849e157f54")
+			(uuid "f471a8d8-c4e1-4dbb-a729-12c38a3235c4")
+		)
+		(pin "3"
+			(uuid "4c09a5a0-e57e-491e-a8c5-e54285b1a700")
+		)
+		(pin "9"
+			(uuid "c60d6853-8776-4c89-b3ca-23bf56b55b57")
+		)
+		(pin "1"
+			(uuid "eb163adf-fda2-47a6-a210-92c15e6d3bde")
+		)
+		(pin "11"
+			(uuid "a2a794d2-c592-4341-95dc-8a0d160afbae")
+		)
+		(pin "5"
+			(uuid "0c828b89-d405-4ec2-a820-af54c2d89c62")
+		)
+		(pin "7"
+			(uuid "d31bdcd4-0242-4632-bf2b-d2c14ec6b765")
 		)
 		(instances
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "U2")
+					(reference "FPC1")
 					(unit 1)
 				)
 			)
@@ -5665,7 +4258,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 50.8 270)
+		(at 102.87 60.96 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5676,7 +4270,7 @@
 		(fields_autoplaced yes)
 		(uuid "f356123f-9e4f-49ec-88e7-6065e24beb95")
 		(property "Reference" "#PWR01"
-			(at 96.52 50.8 0)
+			(at 96.52 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,7 +4281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 99.06 50.7999 90)
+			(at 99.06 60.9601 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5698,7 +4292,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 50.8 0)
+			(at 102.87 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5709,7 +4303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 50.8 0)
+			(at 102.87 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5720,7 +4314,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 50.8 0)
+			(at 102.87 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5737,82 +4331,6 @@
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Auxiliary_Items:Generic_Outline")
-		(at 195.58 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f3c865d4-c586-413e-892e-1c848bffbc59")
-		(property "Reference" "H7"
-			(at 201.93 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Magnet"
-			(at 201.93 130.8099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic outline for a module"
-			(at 195.58 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -5892,17 +4410,6 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(group "walarc_module_common"
-		(uuid "e50a70da-f954-49b9-a3b5-640db188900d")
-		(lib_id "walarc:walarc_module_common")
-		(members "00a3bfe3-0cb4-4b3c-8f74-160ec907c448" "0ddb48a2-7c9b-4d4f-aad2-039546ffa7e0"
-			"535ce4bc-6bd8-4ba3-b499-116301be44fd" "57bc80f2-dec3-4893-aba0-2fa83f3e331f"
-			"674de1ab-afe0-4d39-b2ca-c74a3f16a39f" "81caa360-e35c-42c6-8d38-50a380e717ef"
-			"b3e8d739-82cc-45e9-9628-a4ea17c0250b" "cb964497-cf54-4f56-b9a7-2f8948d94132"
-			"f356123f-9e4f-49ec-88e7-6065e24beb95" "f4dc47fb-630e-4001-ae99-48401e193a70"
-			"f63da37f-a640-4e6a-be5c-78613b9ce2fc"
 		)
 	)
 	(sheet_instances
