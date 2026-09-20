@@ -1,0 +1,33 @@
+{
+  "widget": "trackpad",
+  "params": {
+    "num_rows": 9,
+    "num_cols": 4,
+    "diamond_pitch": 3.5,
+    "diamond_gap": 0.36,
+    "bridge_width": 0.2,
+    "via_drill": 0.3,
+    "via_diameter": 0.6,
+    "mask_shape": "rrect",
+    "clip_mode": "conform",
+    "corner_radius": 1.9,
+    "radius": null,
+    "min_feature": 0.1,
+    "panel_width": 14.0,
+    "panel_height": 30.55,
+    "name": "CT_Trackpad_Microchip",
+    "device": null,
+    "ground_hatch": false,
+    "ground_margin": 0.42,
+    "ground_hatch_width": 0.18,
+    "ground_hatch_pitch": 1.14,
+    "guard_ring": false,
+    "guard_width": 0.8,
+    "guard_gap": 2.0,
+    "guard_break": 0.1,
+    "guard_mask_open": true,
+    "overlay_thickness": 0.0,
+    "overlay_er": 3.0,
+    "board_thickness": 1.6
+  }
+}

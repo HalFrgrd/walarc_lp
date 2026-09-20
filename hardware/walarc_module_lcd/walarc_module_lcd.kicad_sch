@@ -4412,6 +4412,17 @@
 			)
 		)
 	)
+	(group "walarc_module_common"
+		(uuid "d31c51ef-0eaf-40a1-9a14-44d652e4b398")
+		(lib_id "walarc:walarc_module_common")
+		(members "00a3bfe3-0cb4-4b3c-8f74-160ec907c448" "0ddb48a2-7c9b-4d4f-aad2-039546ffa7e0"
+			"4a84d25a-d38e-4465-915f-f3a34debc7c8" "535ce4bc-6bd8-4ba3-b499-116301be44fd"
+			"57bc80f2-dec3-4893-aba0-2fa83f3e331f" "674de1ab-afe0-4d39-b2ca-c74a3f16a39f"
+			"81caa360-e35c-42c6-8d38-50a380e717ef" "b3e8d739-82cc-45e9-9628-a4ea17c0250b"
+			"cb964497-cf54-4f56-b9a7-2f8948d94132" "f356123f-9e4f-49ec-88e7-6065e24beb95"
+			"f4dc47fb-630e-4001-ae99-48401e193a70" "f63da37f-a640-4e6a-be5c-78613b9ce2fc"
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

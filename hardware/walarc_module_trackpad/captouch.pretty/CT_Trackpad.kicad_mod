@@ -1,0 +1,3433 @@
+(footprint "CT_Trackpad"
+	(version 20241229)
+	(generator "kicad-captouch")
+	(generator_version "0.1.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -21.5 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CT_Trackpad"
+		(at 0 21.5 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -10 -20)
+		(end 10 20)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -10.25 -20.25)
+		(end 10.25 20.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd custom
+		(at -6 -17.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "2" smd custom
+		(at -6 -13.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "3" smd custom
+		(at -6 -9.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "4" smd custom
+		(at -6 -5.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "5" smd custom
+		(at -2 -1.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -6.2414 -0.6525)
+					(xy -5.7586 -0.6525)
+					(xy -4 1.1061)
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -5.7586 -0.8525)
+					(xy -6.2414 -0.8525)
+					(xy -8 -2.6111)
+					(xy -8 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "6" smd custom
+		(at -2 2.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -6.2414 -0.6525)
+					(xy -5.7586 -0.6525)
+					(xy -4 1.1061)
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -5.7586 -0.8525)
+					(xy -6.2414 -0.8525)
+					(xy -8 -2.6111)
+					(xy -8 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "7" smd custom
+		(at -6 6.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "8" smd custom
+		(at -6 10.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "9" smd custom
+		(at -6 14.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "10" smd custom
+		(at -6 18.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -2.2414 -0.6525)
+					(xy -1.7586 -0.6525)
+					(xy 0 1.1061)
+					(xy 1.7586 -0.6525)
+					(xy 2.2414 -0.6525)
+					(xy 4 1.1061)
+					(xy 5.7586 -0.6525)
+					(xy 6.2414 -0.6525)
+					(xy 8 1.1061)
+					(xy 9.7586 -0.6525)
+					(xy 10.2414 -0.6525)
+					(xy 12 1.1061)
+					(xy 13.7586 -0.6525)
+					(xy 14.2414 -0.6525)
+					(xy 16 1.1061)
+					(xy 16 -2.6111)
+					(xy 14.2414 -0.8525)
+					(xy 13.7586 -0.8525)
+					(xy 12 -2.6111)
+					(xy 10.2414 -0.8525)
+					(xy 9.7586 -0.8525)
+					(xy 8 -2.6111)
+					(xy 6.2414 -0.8525)
+					(xy 5.7586 -0.8525)
+					(xy 4 -2.6111)
+					(xy 2.2414 -0.8525)
+					(xy 1.7586 -0.8525)
+					(xy 0 -2.6111)
+					(xy -1.7586 -0.8525)
+					(xy -2.2414 -0.8525)
+					(xy -4 -2.6111)
+					(xy -4 1.1061)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0.9811)
+					(xy 1.8586 -0.8775)
+					(xy -1.8586 -0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -11.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -7.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -3.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 0.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 4.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 8.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 12.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 16.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.9811)
+					(xy -1.8586 0.8775)
+					(xy 1.8586 0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 -2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" smd custom
+		(at -8 18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 -0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "11" thru_hole circle
+		(at -8 19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" smd custom
+		(at -4 -19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0.9811)
+					(xy 1.8586 -0.8775)
+					(xy -1.8586 -0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -11.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -7.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -3.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 0.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 4.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 8.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 12.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 2.6111)
+					(xy 1.8586 0.7525)
+					(xy 0 -1.1061)
+					(xy -1.8586 0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.9811)
+					(xy -1.8586 0.8775)
+					(xy 1.8586 0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 -2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" smd custom
+		(at -4 18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 -0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "12" thru_hole circle
+		(at -4 19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" smd custom
+		(at 0 -19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0.9811)
+					(xy 1.8586 -0.8775)
+					(xy -1.8586 -0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -11.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -7.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -3.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 0.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 4.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 8.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 12.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 2.6111)
+					(xy 1.8586 0.7525)
+					(xy 0 -1.1061)
+					(xy -1.8586 0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.9811)
+					(xy -1.8586 0.8775)
+					(xy 1.8586 0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 -2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" smd custom
+		(at 0 18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 -0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "13" thru_hole circle
+		(at 0 19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" smd custom
+		(at 4 -19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0.9811)
+					(xy 1.8586 -0.8775)
+					(xy -1.8586 -0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -11.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -7.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -3.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 0.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 4.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 8.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 12.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 2.6111)
+					(xy 1.8586 0.7525)
+					(xy 0 -1.1061)
+					(xy -1.8586 0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.9811)
+					(xy -1.8586 0.8775)
+					(xy 1.8586 0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 -2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" smd custom
+		(at 4 18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 -0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "14" thru_hole circle
+		(at 4 19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" smd custom
+		(at 8 -19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0.9811)
+					(xy 1.8586 -0.8775)
+					(xy -1.8586 -0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -15.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -11.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -7.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -3.2475)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 0.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 4.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 8.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 12.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.8586 -0.7525)
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 16.7525)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 1.1061)
+					(xy 1.8586 -0.7525)
+					(xy 0 -2.6111)
+					(xy -1.8586 -0.7525)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 19.1225)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 -0.9811)
+					(xy -1.8586 0.8775)
+					(xy 1.8586 0.8775)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 -2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 2)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 6)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 10)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.1 -1.4914)
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 14)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" smd custom
+		(at 8 18)
+		(size 0.5 0.5)
+		(layers "B.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.1 -1.4914)
+					(xy -0.1 1.4914)
+					(xy 0.1 1.4914)
+					(xy 0.1 -1.4914)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 -0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 0.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 3.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 4.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 7.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 8.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 11.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 12.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 15.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 16.9586)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(pad "15" thru_hole circle
+		(at 8 19.0414)
+		(size 0.9 0.9)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+	)
+	(embedded_fonts no)
+)
