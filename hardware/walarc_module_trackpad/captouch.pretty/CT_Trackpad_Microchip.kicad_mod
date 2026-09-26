@@ -1278,7 +1278,7 @@
 	(pad "10" smd custom
 		(at -5.25 -14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1307,7 +1307,7 @@
 	(pad "10" smd custom
 		(at -5.25 -10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1336,7 +1336,7 @@
 	(pad "10" smd custom
 		(at -5.25 -7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1365,7 +1365,7 @@
 	(pad "10" smd custom
 		(at -5.25 -3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1394,7 +1394,7 @@
 	(pad "10" smd custom
 		(at -5.25 0)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1423,7 +1423,7 @@
 	(pad "10" smd custom
 		(at -5.25 3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1452,7 +1452,7 @@
 	(pad "10" smd custom
 		(at -5.25 7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1481,7 +1481,7 @@
 	(pad "10" smd custom
 		(at -5.25 10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1510,7 +1510,7 @@
 	(pad "10" smd custom
 		(at -5.25 14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1953,7 +1953,7 @@
 	(pad "11" smd custom
 		(at -1.75 -14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -1982,7 +1982,7 @@
 	(pad "11" smd custom
 		(at -1.75 -10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2011,7 +2011,7 @@
 	(pad "11" smd custom
 		(at -1.75 -7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2040,7 +2040,7 @@
 	(pad "11" smd custom
 		(at -1.75 -3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2069,7 +2069,7 @@
 	(pad "11" smd custom
 		(at -1.75 0)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2098,7 +2098,7 @@
 	(pad "11" smd custom
 		(at -1.75 3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2127,7 +2127,7 @@
 	(pad "11" smd custom
 		(at -1.75 7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2156,7 +2156,7 @@
 	(pad "11" smd custom
 		(at -1.75 10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2185,7 +2185,7 @@
 	(pad "11" smd custom
 		(at -1.75 14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2628,7 +2628,7 @@
 	(pad "12" smd custom
 		(at 1.75 -14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2657,7 +2657,7 @@
 	(pad "12" smd custom
 		(at 1.75 -10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2686,7 +2686,7 @@
 	(pad "12" smd custom
 		(at 1.75 -7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2715,7 +2715,7 @@
 	(pad "12" smd custom
 		(at 1.75 -3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2744,7 +2744,7 @@
 	(pad "12" smd custom
 		(at 1.75 0)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2773,7 +2773,7 @@
 	(pad "12" smd custom
 		(at 1.75 3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2802,7 +2802,7 @@
 	(pad "12" smd custom
 		(at 1.75 7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2831,7 +2831,7 @@
 	(pad "12" smd custom
 		(at 1.75 10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -2860,7 +2860,7 @@
 	(pad "12" smd custom
 		(at 1.75 14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3321,7 +3321,7 @@
 	(pad "13" smd custom
 		(at 5.25 -14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3350,7 +3350,7 @@
 	(pad "13" smd custom
 		(at 5.25 -10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3379,7 +3379,7 @@
 	(pad "13" smd custom
 		(at 5.25 -7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3408,7 +3408,7 @@
 	(pad "13" smd custom
 		(at 5.25 -3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3437,7 +3437,7 @@
 	(pad "13" smd custom
 		(at 5.25 0)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3466,7 +3466,7 @@
 	(pad "13" smd custom
 		(at 5.25 3.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3495,7 +3495,7 @@
 	(pad "13" smd custom
 		(at 5.25 7)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3524,7 +3524,7 @@
 	(pad "13" smd custom
 		(at 5.25 10.5)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -3553,7 +3553,7 @@
 	(pad "13" smd custom
 		(at 5.25 14)
 		(size 0.5 0.5)
-		(layers "B.Cu")
+		(layers "In1.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
