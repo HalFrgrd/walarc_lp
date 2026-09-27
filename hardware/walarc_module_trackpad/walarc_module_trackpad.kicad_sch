@@ -2163,6 +2163,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "I moved SCL to here for easier routing"
+		(exclude_from_sim no)
+		(at 151.13 48.514 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d14b70ed-a814-4ee9-b954-66ab723456c8")
+	)
 	(text "Should be pulled up by MCU"
 		(exclude_from_sim no)
 		(at 185.928 81.28 0)
@@ -2651,30 +2661,6 @@
 			)
 		)
 	)
-	(global_label "SPI_CS"
-		(shape input)
-		(at 120.65 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "674de1ab-afe0-4d39-b2ca-c74a3f16a39f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.1666 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "ROW_5"
 		(shape input)
 		(at 208.28 118.11 180)
@@ -2965,17 +2951,17 @@
 	)
 	(global_label "I2C_SCL"
 		(shape input)
-		(at 107.95 45.72 180)
+		(at 120.65 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "cb964497-cf54-4f56-b9a7-2f8948d94132")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.4053 45.72 0)
+			(at 131.1947 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2983,7 +2969,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
