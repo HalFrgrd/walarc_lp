@@ -1733,6 +1733,14 @@
 		(color 0 0 0 0)
 		(uuid "ef13000f-e9dd-4863-9128-0e01703d39a4")
 	)
+	(no_connect
+		(at 198.12 40.64)
+		(uuid "4dfa0de5-6a0c-4c5a-8e94-dd86a85779d1")
+	)
+	(no_connect
+		(at 198.12 73.66)
+		(uuid "f38d7a87-25eb-447e-8ace-a4e40393385c")
+	)
 	(wire
 		(pts
 			(xy 162.56 58.42) (xy 160.02 58.42)
@@ -2567,85 +2575,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 73.66 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31e8c708-754e-4f82-82cd-c95437386250")
-		(property "Reference" "#PWR016"
-			(at 198.12 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 198.12 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f20f296-72d4-438e-95b3-5bae3bbb0ea3")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 153.67 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -3167,85 +3096,6 @@
 			(project "walarc_module_lcd"
 				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
 					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 198.12 40.64 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61a7a760-843c-4468-b69a-f5fd6ecd3f1d")
-		(property "Reference" "#PWR015"
-			(at 198.12 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 198.12 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24c34977-584f-41fd-9598-b758bc6cc5f5")
-		)
-		(instances
-			(project "walarc_module_lcd"
-				(path "/45ddfb3b-d7ff-4bc2-8c7f-2771da83ab82"
-					(reference "#PWR015")
 					(unit 1)
 				)
 			)
