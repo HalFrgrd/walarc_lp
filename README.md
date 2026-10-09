@@ -15,9 +15,12 @@
 # Components
 
 - MCU: Holyiot 20046
-    - nrf5340 module that has many gpio all castellated (easy to solder). This enables the direct switch to gpio connections instead of matrix scanning.
-    - Comes with the VDDH stuff already set up so it can be powered directly from lipo / usb.
-    - Reasonably easy to procure
+    - nRF5340 Dual-Core module (Cortex-M33 Application Core + Cortex-M33 Network Core) with castellated pads. Enables direct switch-to-GPIO connections without matrix diodes.
+    - Onboard crystals: 32 MHz high-frequency crystal (`Y1`) + 32.768 kHz low-frequency crystal (`X1`) for high-accuracy Bluetooth timing.
+    - Integrated DC/DC inductors and capacitors for both VREGMAIN and VREGH.
+    - Built-in `VDDH` High Voltage regulator input connected directly to `VSYS` (LiPo / USB power).
+    - Flashing & Firmware Guide: See [firmware/README.md](firmware/README.md) for critical `probe-rs` dual-core flashing instructions (PR #4233) and MCUboot USB serial recovery.
+
 
 
 - Module pin header / socket

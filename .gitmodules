@@ -4,3 +4,4 @@
 [submodule "firmware"]
 	path = firmware
 	url = git@github.com:HalFrgrd/zmk-config.git
+	branch = master

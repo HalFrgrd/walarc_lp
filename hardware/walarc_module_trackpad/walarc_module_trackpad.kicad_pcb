@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -1330,10 +1329,9 @@
 		)
 	)
 	(footprint "easyeda:HDR-SMD_FTSH-105-02-L-DV-TR"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d1126abf-c7b8-400c-8bec-afac9a285162")
-		(at 129.6 105.96)
+		(at 129.6 106.26)
 		(property "Reference" "H2"
 			(at 0 -6.035 0)
 			(layer "F.SilkS")
