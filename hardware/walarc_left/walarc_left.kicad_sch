@@ -7166,6 +7166,17 @@
 		)
 		(uuid "df88abc7-49ea-4f52-9758-4be23363316e")
 	)
+	(text "For next version, I would use a standard smt usb port. the thin pcb meant that this was hard to solder and sticks out."
+		(exclude_from_sim no)
+		(at 328.676 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 15 29 1)
+			)
+		)
+		(uuid "3b6aca17-d240-456c-91be-1bc0ff8e6a23")
+	)
 	(text ""
 		(exclude_from_sim no)
 		(at 350.012 50.546 0)
