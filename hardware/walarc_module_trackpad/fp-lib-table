@@ -1,6 +1,7 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "halfr") (type "KiCad") (uri "/home/hal/projects/walarc_lp/hardware/kicad_assets/halfr.pretty") (options "") (descr ""))
-	(lib (name "easyeda") (type "KiCad") (uri "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.pretty") (options "") (descr ""))
+	(lib (name "halfr") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/halfr.pretty") (options "") (descr ""))
+	(lib (name "easyeda") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/easyeda.pretty") (options "") (descr ""))
+	(lib (name "slick_bug_target") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/slickbug/hardware/slick_bug_target/slick_bug_target.pretty") (options "") (descr "SlickBug SWD Target Footprints"))
 	(lib (name "captouch") (type "KiCad") (uri "${KIPRJMOD}/captouch.pretty") (options "") (descr ""))
 )

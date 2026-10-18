@@ -2,5 +2,6 @@
 	(version 7)
 	(lib (name "halfr") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/halfr.pretty") (options "") (descr ""))
 	(lib (name "easyeda") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/easyeda.pretty") (options "") (descr ""))
+	(lib (name "slick_bug_target") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/slickbug/hardware/slick_bug_target/slick_bug_target.pretty") (options "") (descr "SlickBug SWD Target Footprints"))
 	(lib (name "keyswitches") (type "KiCad") (uri "${KIPRJMOD}/../kicad_assets/third_party/keyswitches.pretty") (options "") (descr ""))
 )

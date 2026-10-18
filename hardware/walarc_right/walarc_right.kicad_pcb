@@ -38547,7 +38547,7 @@
 			)
 		)
 	)
-	(footprint "halfr:SlickBug_Target_V1"
+	(footprint "slick_bug_target:SlickBug_Target_V1"
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "730832d6-47b4-4326-b7ba-a1b960e6bd76")

@@ -3,16 +3,23 @@
 	(lib
 		(name "halfr")
 		(type "KiCad")
-		(uri "/home/hal/projects/walarc_lp/hardware/kicad_assets/halfr.kicad_sym")
+		(uri "${KIPRJMOD}/../kicad_assets/halfr.kicad_sym")
 		(options "")
 		(descr "")
 	)
 	(lib
 		(name "easyeda")
 		(type "KiCad")
-		(uri "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.kicad_sym")
+		(uri "${KIPRJMOD}/../kicad_assets/easyeda.kicad_sym")
 		(options "")
 		(descr "")
+	)
+	(lib
+		(name "slick_bug_target")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/../kicad_assets/slickbug/hardware/slick_bug_target/slick_bug_target.kicad_sym")
+		(options "")
+		(descr "SlickBug SWD Target Connector")
 	)
 	(lib
 		(name "captouch")

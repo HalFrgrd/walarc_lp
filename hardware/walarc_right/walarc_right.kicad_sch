@@ -5763,7 +5763,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "halfr:Conn_SWD_SlickBug_V1"
+		(symbol "slick_bug_target:Conn_SWD_SlickBug_V1"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -5789,7 +5789,7 @@
 					)
 				)
 			)
-			(property "Footprint" "halfr:SlickBug_Target_V1"
+			(property "Footprint" "slick_bug_target:SlickBug_Target_V1"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11549,7 +11549,7 @@
 		)
 	)
 	(symbol
-		(lib_id "halfr:Conn_SWD_SlickBug_V1")
+		(lib_id "slick_bug_target:Conn_SWD_SlickBug_V1")
 		(at 499.11 259.08 0)
 		(unit 1)
 		(body_style 1)
@@ -11580,7 +11580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "halfr:SlickBug_Target_V1"
+		(property "Footprint" "slick_bug_target:SlickBug_Target_V1"
 			(at 499.11 276.86 0)
 			(hide yes)
 			(show_name no)
