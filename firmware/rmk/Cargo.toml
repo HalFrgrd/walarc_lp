@@ -1,0 +1,81 @@
+[package]
+name = "walarc-rmk"
+version = "0.1.0"
+authors = ["HalFrgrd"]
+description = "Walarc Low-Profile Split Keyboard Firmware (RMK / nRF5340)"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "central"
+path = "src/central.rs"
+
+[[bin]]
+name = "peripheral"
+path = "src/peripheral.rs"
+
+[dependencies]
+rmk = { git = "https://github.com/rmk-rs/rmk", rev = "dd10dd0d363bd90b4311c8cf6734d5f4bec731b5", default-features = false, features = [
+    "defmt",
+    "storage",
+    "vial",
+    "watchdog",
+    "_ble",
+    "split",
+    "async_matrix",
+    "subrating",
+] }
+
+embassy-executor = { version = "0.10", features = [
+    "defmt",
+    "platform-cortex-m",
+    "executor-thread",
+] }
+embassy-nrf = { version = "0.11", features = [
+    "defmt",
+    "nrf5340-app-s",
+    "time-driver-rtc1",
+    "gpiote",
+    "unstable-pac",
+    "nfc-pins-as-gpio",
+    "time",
+] }
+embassy-time = { version = "0.5", features = [
+    "tick-hz-32_768",
+    "defmt",
+    "defmt-timestamp-uptime",
+] }
+embassy-sync = { version = "0.8", features = ["defmt"] }
+embassy-futures = { version = "0.1", features = ["defmt"] }
+embedded-io = { version = "0.7", features = ["defmt"] }
+embedded-io-async = { version = "0.7", features = ["defmt"] }
+
+bt-hci = { version = "0.10", features = ["defmt"] }
+rand_core = "0.6"
+rand_chacha = { version = "0.3", default-features = false }
+cortex-m = { version = "0.7.7", features = ["inline-asm", "critical-section-single-core"] }
+cortex-m-rt = "0.7.5"
+defmt = "1"
+defmt-rtt = "1"
+panic-probe = { version = "1", features = ["print-defmt"] }
+static_cell = "2"
+
+[build-dependencies]
+const-gen = "1.6"
+json = "0.12"
+xz2 = "0.1.7"
+
+[profile.dev]
+codegen-units = 1
+debug = true
+opt-level = 1
+overflow-checks = true
+lto = false
+panic = "unwind"
+
+[profile.release]
+codegen-units = 1
+debug = true
+opt-level = "z"
+overflow-checks = false
+lto = "fat"
