@@ -14,7 +14,7 @@ I'd recommend reading https://halfrigaard.com/blog/walarc/.
 - Reed switches and magnets to auto turn off when folded (Not implemented but I have BLE RSSI proximity based sensing instead)
 
 ## Ordering
-- 3d models: /home/hal/projects/walarc_lp/hardware/order
+- 3d models: [hardware/order](hardware/order)
 - You can 3d print the case, but you should use the 3d printing version of the case instead: https://cad.onshape.com/documents/992153ccb88739ae7d7422e2/w/85fa67f8c27e275373c7b3b7/e/caae2d2dbf0cb04f41fe17a4?renderMode=0&uiState=6b0afc614e35128dd1f9b147
 - Most things should be available for ordering via JLCPCB, LCSC, JLC3DP, JLCCNC.
 - Happy to help anyone who wants to build one!
@@ -26,7 +26,7 @@ I'd recommend reading https://halfrigaard.com/blog/walarc/.
     - Onboard crystals: 32 MHz high-frequency crystal (`Y1`) + 32.768 kHz low-frequency crystal (`X1`) for high-accuracy Bluetooth timing.
     - Integrated DC/DC inductors and capacitors for both VREGMAIN and VREGH.
     - Built-in `VDDH` High Voltage regulator input connected directly to `VSYS` (LiPo / USB power).
-    - Flashing & Firmware Guide: See [firmware/README.md](firmware/README.md) for critical `probe-rs` dual-core flashing instructions (PR #4233) and MCUboot USB serial recovery.
+    - Flashing & Firmware Guide: See [firmware/zmk/README.md](firmware/zmk/README.md) for critical `probe-rs` dual-core flashing instructions (PR #4233) and MCUboot USB serial recovery.
 
 - Module pin header / socket
     - The height between the module pcb and the main pcb is 8.5mm (if sunken) or 9.5mm if not.

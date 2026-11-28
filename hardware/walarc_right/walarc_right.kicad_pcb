@@ -4947,7 +4947,7 @@
 			(uuid "d80afd2e-59e2-4b63-b344-8fafa5035762")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/HDR-SMD_10P-P1.27-F-LS-2X5P.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/HDR-SMD_10P-P1.27-F-LS-2X5P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6732,18 +6732,6 @@
 			(uuid "d7706d0c-58c2-411b-83ba-bb80d8155a9d")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/Downloads/left_case_Main(4).step"
-			(hide yes)
-			(offset
-				(xyz -45 83.5 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "halfr:HOLYIOT_20046_NRF5340_THT"
 		(locked yes)
@@ -8890,7 +8878,7 @@
 			(uuid "fb85c19f-59ab-4b41-b314-9b973572b824")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9158,7 +9146,7 @@
 			(uuid "ebd099bf-4679-40c1-b00b-ec6aa2543c3a")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14277,7 +14265,7 @@
 			(uuid "ceee857b-ac66-4e9b-b33e-8d8ee342f771")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/SW-SMD_2P-TS24CA.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/SW-SMD_2P-TS24CA.wrl"
 			(offset
 				(xyz 0 0.68 0.4)
 			)
@@ -23432,7 +23420,7 @@
 			(uuid "0d3f1881-2cc8-46e6-8ec7-c4758fcb7786")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/SW-TH_MK-12D13G4-B.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/SW-TH_MK-12D13G4-B.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31754,7 +31742,7 @@
 			(uuid "0b4c53d1-a967-49e1-ae35-f65015750e84")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/HDR-SMD_10P-P1.27-F-LS-2X5P.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/HDR-SMD_10P-P1.27-F-LS-2X5P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38077,7 +38065,7 @@
 			(uuid "14ac4914-f788-4f77-a235-65fc59177b3e")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/kicad_assets/easyeda.3dshapes/F0805_L2.1-W1.4-H0.8.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/F0805_L2.1-W1.4-H0.8.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

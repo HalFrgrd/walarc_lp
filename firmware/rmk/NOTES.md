@@ -90,7 +90,7 @@ cargo run --release --bin peripheral
 cargo run --release --bin central
 ```
 
-`cargo run` automatically runs [`scripts/mcuboot.py`](file:///home/hal/projects/walarc_lp/firmware/rmk/scripts/mcuboot.py), which:
+`cargo run` automatically runs [`scripts/mcuboot.py`](scripts/mcuboot.py), which:
 1. Extracts the raw binary via `llvm-objcopy -O binary`.
 2. Prepends the 512-byte (`0x200`) MCUboot header (`magic = 0x96f3b83d`) and appends the SHA256 TLV trailer (`0x6907`) to produce `target/thumbv8m.main-none-eabihf/release/{central,peripheral}.signed.bin`.
 3. Uploads the `.signed.bin` image via `smpmgr --timeout 5 --port /dev/ttyACM0 upgrade <image>.signed.bin`.

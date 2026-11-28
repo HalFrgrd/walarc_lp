@@ -2035,7 +2035,7 @@
 			(uuid "f7fd0818-cb20-4cfe-8c35-5a12eca08a6f")
 		)
 		(embedded_fonts no)
-		(model "/home/hal/projects/walarc_lp/hardware/kicad_assets/easyeda.3dshapes/FPC-SMD_10P-P0.50_HC-FPC-05-09-10RLTAG.wrl"
+		(model "${KIPRJMOD}/../kicad_assets/easyeda.3dshapes/FPC-SMD_10P-P0.50_HC-FPC-05-09-10RLTAG.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

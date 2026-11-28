@@ -1,7 +1,7 @@
 [submodule "hardware/kicad_assets"]
 	path = hardware/kicad_assets
-	url = git@github.com:HalFrgrd/kicad_assets
+	url = https://github.com/HalFrgrd/kicad_assets.git
 [submodule "firmware"]
 	path = firmware/zmk
-	url = git@github.com:HalFrgrd/zmk-config.git
+	url = https://github.com/HalFrgrd/zmk-config.git
 	branch = master
