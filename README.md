@@ -1,6 +1,8 @@
+# Walarc keyboard
 
+I'd recommend reading https://halfrigaard.com/blog/walarc/.
 
-# Design goals
+## Design goals
 - Low profile aluminium case keyboard with top and bottom cases
 - All components are easy to solder.
     - Meaning it can be done using a fine tipped soldering iron.
@@ -9,10 +11,15 @@
 - Low power display
 - Extensible module system (possible trackpad)
 - Magnets to hold sides together for storage
-- Reed switches and magnets to auto turn off when folded
+- Reed switches and magnets to auto turn off when folded (Not implemented but I have BLE RSSI proximity based sensing instead)
 
+## Ordering
+- 3d models: /home/hal/projects/walarc_lp/hardware/order
+- You can 3d print the case, but you should use the 3d printing version of the case instead: https://cad.onshape.com/documents/992153ccb88739ae7d7422e2/w/85fa67f8c27e275373c7b3b7/e/caae2d2dbf0cb04f41fe17a4?renderMode=0&uiState=6b0afc614e35128dd1f9b147
+- Most things should be available for ordering via JLCPCB, LCSC, JLC3DP, JLCCNC.
+- Happy to help anyone who wants to build one!
 
-# Components
+## Components
 
 - MCU: Holyiot 20046
     - nRF5340 Dual-Core module (Cortex-M33 Application Core + Cortex-M33 Network Core) with castellated pads. Enables direct switch-to-GPIO connections without matrix diodes.
@@ -20,8 +27,6 @@
     - Integrated DC/DC inductors and capacitors for both VREGMAIN and VREGH.
     - Built-in `VDDH` High Voltage regulator input connected directly to `VSYS` (LiPo / USB power).
     - Flashing & Firmware Guide: See [firmware/README.md](firmware/README.md) for critical `probe-rs` dual-core flashing instructions (PR #4233) and MCUboot USB serial recovery.
-
-
 
 - Module pin header / socket
     - The height between the module pcb and the main pcb is 8.5mm (if sunken) or 9.5mm if not.
@@ -39,6 +44,6 @@
     - cover in a gliding surface? Screen protector?
     - Zephyr stuff here: https://github.com/Sens-Wear/firmware/blob/main/README.md
 
-# Inspired by
+## Inspired by
 - [LP44_split](https://github.com/juncho26/LP44_Split)
 - [delta-omega](https://github.com/unspecworks/delta-omega)
